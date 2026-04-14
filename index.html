@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zia Travel Agency</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo" style="color: red;">✈   Zia Travel Agency</div>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1 id="typing"></h1>
+    <p style="font-size: 25px; font-style: italic; color: rgb(12, 193, 254);">Visa • Flights • Tours • Hotel Booking Worldwide</p>
+    <button onclick="scrollToBooking()">Explore Now</button>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section hidden" id="services">
+  <h2>Our Premium Services</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="img" ><img src="./images/visa-assis-820x400.webp" width="300px" height="160px" style="border-radius: 10px;"></div>
+      <h3>Visa Assistance</h3>
+      <p>Fast & trusted visa processing for all countries</p>
+    </div>
+
+    <div class="card">
+      <div class="img"><img src="./images/senior-indian-couple_53876-15893.avif" width="300px" height="160px" style="border-radius: 10px;"></div>
+      <h3>Flight Booking</h3>
+      <p>Cheap international air tickets worldwide</p>
+    </div>
+
+    <div class="card">
+      <div class="img"><img src="./images/tour.jpeg" width="300px" height="160px" style="border-radius: 10px;"></div>
+      <h3>Tour Packages</h3>
+      <p>Luxury & family tour packages</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="section hidden" id="destinations">
+  <h2>Top Destinations</h2>
+
+  <div class="grid">
+
+    <div class="card big">
+      <div class="img2"> <img src="./images/uae.webp" width="300px" height="200px"></div>
+      <h3>Dubai</h3>
+    </div>
+
+    <div class="card big">
+      <div class="img2"><img src="./images/turkey.jpg" width="300px" height="200px"></div>
+      <h3>Turkey</h3>
+    </div>
+
+    <div class="card big">
+      <div class="img2"><img src="./images/image.png" width="300px" height="200px" ></div>
+      <h3>UK</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="section hidden" id="booking">
+  <h2>Book Your Trip</h2>
+
+  <form id="form">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="text" placeholder="Destination Country" required>
+    <input type="date" required>
+    <button type="submit">Submit Booking</button>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section class="section hidden" id="contact">
+  <h2>Contact Zia Travel Agency</h2>
+
+  <div class="contact" style="width: 500px; height: 300px;">
+    <p style="font-size: 20px; padding: 10px;">📍 Peshawar, Pakistan</p>
+    <p style="font-size: 20px; padding: 10px;">📧 ziamudassir17@gmail.com</p>
+    <p style="font-size: 20px; padding: 10px;">📞 +92 3705140238</p>
+
+    <a href="https://wa.me/923705140238" class="whatsapp" style="width: 200px; margin-left: 120px; border-radius: 25px;margin-top: 30px;padding: 25px;">WhatsApp Us</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Zia Travel Agency</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

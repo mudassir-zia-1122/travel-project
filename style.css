@@ -1,0 +1,300 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior:smooth;
+}
+
+/* ================= NAVBAR ================= */
+header{
+  position:fixed;
+  top:0;
+  
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px 50px;
+  background:rgba(8,20,40,0.85);
+  backdrop-filter:blur(12px);
+  color:white;
+  z-index:1000;
+  font-size: 30px;
+  font-style: italic;
+  
+  transition:0.3s;
+}
+
+header:hover{
+  background:rgba(8,20,40,0.95);
+}
+
+nav a{
+  color:white;
+  margin:0 16px;
+  text-decoration:none;
+  font-weight:600;
+  font-size:17px;
+  position:relative;
+}
+
+nav a::after{
+  content:'';
+  position:absolute;
+  bottom:-5px;
+  left:0;
+  width:0%;
+  height:2px;
+  background:#00b4d8;
+  transition:0.3s;
+}
+
+nav a:hover::after{
+  width:100%;
+}
+
+.menu{
+  display:none;
+  font-size:28px;
+  cursor:pointer;
+}
+
+/* ================= HERO ================= */
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+    url("https://source.unsplash.com/1600x900/?travel,airport,airplane,sky") center/cover;
+  background-attachment:fixed;
+}
+
+.hero h1{
+  font-size:65px;
+  font-weight:800;
+  letter-spacing:1px;
+  animation:fadeDown 1s ease;
+}
+
+.hero p{
+  font-size:22px;
+  margin-top:12px;
+  opacity:0.9;
+}
+
+.hero button{
+  margin-top:25px;
+  padding:14px 32px;
+  border:none;
+  background:linear-gradient(45deg,#00b4d8,#0077b6);
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+  border-radius:30px;
+  transition:0.3s;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.hero button:hover{
+  transform:scale(1.08);
+}
+
+/* ================= SECTIONS ================= */
+.section{
+  padding:120px 20px;
+  text-align:center;
+  background:#f5f7fa;
+}
+
+.section:nth-child(even){
+  background:#ffffff;
+}
+
+.section h2{
+  font-size:45px;
+  margin-bottom:40px;
+  color:#0a192f;
+}
+
+/* ================= GRID ================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* ================= CARD ================= */
+.card{
+  background:white;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.12);
+  transition:0.4s;
+  overflow:hidden;
+  position:relative;
+}
+
+.card:hover{
+  transform:translateY(-12px);
+  box-shadow:0 20px 45px rgba(0,0,0,0.18);
+}
+
+/* IMAGE PLACEHOLDER (BETTER LOOK) */
+.img{
+  height:160px;
+  background:linear-gradient(135deg,#00b4d8,#90e0ef);
+  border-radius:12px;
+  margin-bottom:15px;
+}
+
+.img2{
+  height:200px;
+  background:linear-gradient(135deg,#ffb703,#fb8500);
+  border-radius:12px;
+}
+
+/* ================= BIG CARD ================= */
+.big h3{
+  font-size:22px;
+  margin-top:12px;
+  color:#0a192f;
+}
+
+/* ================= FORM ================= */
+form{
+  display:flex;
+  flex-direction:column;
+  width:400px;
+  margin:auto;
+  gap:15px;
+  background:white;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+form input{
+  padding:14px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  font-size:15px;
+  outline:none;
+  transition:0.3s;
+}
+
+form input:focus{
+  border-color:#00b4d8;
+  box-shadow:0 0 10px rgba(0,180,216,0.3);
+}
+
+form button{
+  padding:14px;
+  background:linear-gradient(45deg,#0a192f,#00b4d8);
+  color:white;
+  border:none;
+  cursor:pointer;
+  border-radius:10px;
+  font-size:16px;
+  transition:0.3s;
+}
+
+form button:hover{
+  transform:scale(1.05);
+}
+
+/* ================= CONTACT BOX ================= */
+.contact{
+  background:linear-gradient(135deg,#0a192f,#14213d);
+  color:white;
+  padding:30px;
+  display:inline-block;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.whatsapp{
+  display:block;
+  margin-top:12px;
+  background:#25d366;
+  color:white;
+  padding:12px;
+  text-decoration:none;
+  border-radius:8px;
+  line-height: 10px;
+  transition:0.3s;
+}
+
+.whatsapp:hover{
+  transform:scale(1.05);
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#0a192f;
+  color:white;
+  text-align:center;
+  padding:25px;
+  font-size:16px;
+}
+
+/* ================= ANIMATION ================= */
+.hidden{
+  opacity:0;
+  transform:translateY(60px);
+  transition:1s;
+}
+
+.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeDown{
+  from{opacity:0; transform:translateY(-50px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .hero h1{font-size:45px;}
+}
+
+@media(max-width:600px){
+  .grid{grid-template-columns:1fr;}
+
+  header{
+    padding:18px 20px;
+  }
+
+  nav{
+    display:none;
+    position:absolute;
+    top:70px;
+    left:0;
+    width:100%;
+    background:#0a192f;
+  }
+
+  nav a{
+    display:block;
+    padding:12px;
+  }
+
+  .menu{
+    display:block;
+  }
+
+  form{
+    width:90%;
+  }
+}
